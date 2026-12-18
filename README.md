@@ -8,7 +8,7 @@ A Windows-based backup management application designed to simplify backup job co
 
 ## 📸 Screenshots
 
-![Backup Manager Main Interface](images/screensho.png)
+![Backup Manager Main Interface](Images/Screenshot.png)
 
 *Backup Manager – Main Interface*
 
