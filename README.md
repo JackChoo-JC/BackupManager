@@ -25,6 +25,48 @@ A Windows-based backup management application designed to simplify backup job co
 
 ---
 
+## 📖 How to Use
+
+### 1. Create a Backup Job
+
+1. Open Backup Manager.
+2. Click **Create Job** to configure a new backup job.
+3. Add the configured job to the job list.
+4. Review your job configuration.
+
+### 2. Save Backup Jobs
+
+Click **Save Job** to apply and save your configurations.
+
+When you save:
+
+- The backup job configuration is saved into a JSON file.
+- The job is registered in Windows Task Scheduler.
+- The scheduled task is automatically created based on the configured job settings.
+- Your saved jobs are displayed in the job list.
+
+> **Note:** Saving the job triggers the task registration process. Ensure Backup Manager has the required Windows permissions.
+
+---
+
+### 🗑️ How to Remove a Backup Job
+
+To remove an existing scheduled backup job:
+
+1. Open Backup Manager.
+2. Select the job you want to remove.
+3. Remove the selected job from the job list.
+4. Click **Save Job** to apply the changes.
+
+**Automatic Task Removal:**
+
+- The corresponding scheduled task is automatically deleted from Windows Task Scheduler.
+- The JSON configuration is updated.
+- If all jobs are removed, the job list will be empty.
+- No manual deletion through Windows Task Scheduler is required.
+
+---
+
 ## 🛠️ Development
 
 | Component | Technology |
