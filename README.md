@@ -91,7 +91,7 @@ To remove an existing scheduled backup job:
 | Beta 6 | 7-Zip Backup Integration | ✅ Completed |
 | Beta 7 | Testing & Validation | ✅ Completed |
 | Beta 8 | Versioned Backup & Retention Days | ✅ Completed |
-| **v2.1.0** | **Official Stable Release** | ✅ **Released** |
+| **v2.1.0** | **Official Initial Stable Release** | ✅ **Released** |
 
 ---
 
