@@ -83,13 +83,15 @@ To remove an existing scheduled backup job:
 
 | Version | Feature | Status |
 |---|---|---|
-| V1 | User Interface | ✅ Completed |
-| V2 | JSON Storage | ✅ Completed |
-| V3 | Browse & Job Management | ✅ Completed |
-| V4 | Task Scheduler Integration | ✅ Completed |
-| V5 | Backup Engine | ✅ Completed |
-| V6 | Integrated 7 ZipBackup | ✅ Completed |
-| V7 | Testing | 🚧 In Progress |
+| Beta 1 | User Interface | ✅ Completed |
+| Beta 2 | JSON Storage | ✅ Completed |
+| Beta 3 | Browse & Job Management | ✅ Completed |
+| Beta 4 | Task Scheduler Integration | ✅ Completed |
+| Beta 5 | Backup Engine | ✅ Completed |
+| Beta 6 | 7-Zip Backup Integration | ✅ Completed |
+| Beta 7 | Testing & Validation | ✅ Completed |
+| Beta 8 | Versioned Backup & Retention Days | ✅ Completed |
+| **v2.1.0** | **Official Stable Release** | ✅ **Released** |
 
 ---
 
