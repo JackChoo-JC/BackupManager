@@ -1,0 +1,19 @@
+### Backup Types Guide
+
+**1. Standard Backup**
+- Copies new and modified files.
+- Skips unchanged files.
+- Does not delete extra files in the destination.
+- **Recommended for regular daily backups.**
+
+**2. Mirror Backup**
+- Makes the destination match the source.
+- Copies new and modified files.
+- Deletes destination files that no longer exist in the source.
+- **Warning: Deleted source files will also be removed from the backup.**
+
+**3. Versioned Backup**
+- Creates a new timestamped ZIP backup each time.
+- Preserves previous backup versions.
+- Automatically deletes expired backups based on the retention setting.
+- **Retention: 0 days = Keep Forever.**
