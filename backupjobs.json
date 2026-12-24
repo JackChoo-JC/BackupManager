@@ -1,0 +1,12 @@
+﻿[
+    {
+        "JobName":  "SAMPLE",
+        "Schedule":  "Daily",
+        "Time":  "00:00",
+        "Type":  "Versioned Backup",
+        "Source":  "C:\\DATA",
+        "Destination":  "D:\\BACKUP",
+        "RunAsAdmin":  false,
+        "RetentionDays":  7
+    }
+]
